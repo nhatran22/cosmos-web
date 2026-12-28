@@ -98,8 +98,8 @@ const getDownloadPath = (productId: string) => {
             '/nghiem-thu/ACS Cosmos 6-20kVA -rebrand/Cosmos ACS 6-20KVA Tower UPS user manual.pdf'];
     }
     if (productId === '131055bc-e0f3-471c-b379-9f2d92f1814d') {
-        return ['/nghiem-thu/ACT Cosmos 60kVA -rebrand/Cosmos ACT 10-200kVA Tower UPS User Manual.pdf',
-            '/nghiem-thu/ACT Cosmos 60kVA -rebrand/ACT_Series_Product_Brochure__Cosmos.pdf'];
+        return ['/nghiem-thu/ACT Cosmos 60kVA -rebrand/COSMOS RF ACT 10-200kVA Tower UPS User Manual.pdf',
+            '/nghiem-thu/ACT Cosmos 60kVA -rebrand/COSMOS RF ACT Series Product Brochure.pdf'];
     }
 };
 
