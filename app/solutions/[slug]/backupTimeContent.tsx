@@ -193,7 +193,7 @@ export default function BackupTimeContent() {
       </table>
 
       <h2 className="mb-3 mt-10 border-b border-[#e3e7ea] pb-2 text-[21px] font-bold tracking-[-0.01em]">
-        6. Battery configurations for COSMOS 10, 20 and 30 kVA UPS
+        6. Battery configurations for COSMOS 10, 20, 30 and 90 kVA UPS
       </h2>
       <p className="mb-3.5">
         The table below shows the battery banks used with COSMOS tower and rack UPS units and the backup time each bank delivers at 100% load. Each system uses one battery string in an external battery cabinet with a battery circuit breaker (BCB).
@@ -227,6 +227,12 @@ export default function BackupTimeContent() {
               <td style={{ textAlign: "center" }} className="font-bold">40</td>
               <td style={{ textAlign: "center" }} className="font-bold">31.2 min</td>
             </tr>
+            <tr>
+              <td><span className="font-bold">TT090EL</span><br /><span className="text-[13px] text-[#5b6670]">90 kVA / 90 kW tower UPS</span></td>
+              <td>1 string × 40 blocks 12 V / 150 Ah<br /><span className="text-[13px] text-[#5b6670]">480 Vdc</span></td>
+              <td style={{ textAlign: "center" }} className="font-bold">40</td>
+              <td style={{ textAlign: "center" }} className="font-bold">31.2 min</td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -236,6 +242,7 @@ export default function BackupTimeContent() {
         <div className="ex-calc">TT010ELR: T = (9 × 60 × 240 × 1.0) / 10,000 × 65 % = 12.96 × 65 % = <span className="font-bold text-[#c8102e]">8.4 minutes</span></div>
         <div className="ex-calc">TT020EL: T = (33 × 60 × 480 × 1.0) / 20,000 × 65 % = 47.52 × 65 % = <span className="font-bold text-[#c8102e]">30.9 minutes</span></div>
         <div className="ex-calc">TT030EL: T = (50 × 60 × 480 × 1.0) / 30,000 × 65 % = 48 × 65 % = <span className="font-bold text-[#c8102e]">31.2 minutes</span></div>
+        <div className="ex-calc">TT090EL: T = (150 × 60 × 480 × 1.0) / 90,000 × 65 % = 48 × 65 % = <span className="font-bold text-[#c8102e]">31.2 minutes</span></div>
       </div>
 
       <div className="my-5 rounded-lg border border-[#f3d6dc] bg-[#fdf2f4] p-4 text-[14.5px]">
