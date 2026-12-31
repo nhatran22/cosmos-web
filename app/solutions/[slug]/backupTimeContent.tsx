@@ -192,9 +192,55 @@ export default function BackupTimeContent() {
         </tbody>
       </table>
 
+      <h2 className="mb-3 mt-10 border-b border-[#e3e7ea] pb-2 text-[21px] font-bold tracking-[-0.01em]">
+        6. Battery configurations for COSMOS 10, 20 and 30 kVA UPS
+      </h2>
+      <p className="mb-3.5">
+        The table below shows the battery banks used with COSMOS tower and rack UPS units and the backup time each bank delivers at 100% load. Each system uses one battery string in an external battery cabinet with a battery circuit breaker (BCB).
+      </p>
+      <div className="overflow-x-auto">
+        <table className="html-table" style={{ minWidth: "520px" }}>
+          <thead>
+            <tr>
+              <th>UPS</th>
+              <th>Battery bank</th>
+              <th style={{ textAlign: "center", width: "110px" }}>Number of batteries</th>
+              <th style={{ textAlign: "center", width: "120px" }}>Backup time at 100% load (D = 65 %)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span className="font-bold">TT010ELR</span><br /><span className="text-[13px] text-[#5b6670]">10 kVA / 10 kW rack UPS</span></td>
+              <td>1 string × 20 blocks 12 V / 9 Ah<br /><span className="text-[13px] text-[#5b6670]">240 Vdc</span></td>
+              <td style={{ textAlign: "center" }} className="font-bold">20</td>
+              <td style={{ textAlign: "center" }} className="font-bold">8.4 min</td>
+            </tr>
+            <tr>
+              <td><span className="font-bold">TT020EL</span><br /><span className="text-[13px] text-[#5b6670]">20 kVA / 20 kW tower UPS</span></td>
+              <td>1 string × 40 blocks 12 V / 33 Ah<br /><span className="text-[13px] text-[#5b6670]">480 Vdc</span></td>
+              <td style={{ textAlign: "center" }} className="font-bold">40</td>
+              <td style={{ textAlign: "center" }} className="font-bold">30.9 min</td>
+            </tr>
+            <tr>
+              <td><span className="font-bold">TT030EL</span><br /><span className="text-[13px] text-[#5b6670]">30 kVA / 30 kW tower UPS</span></td>
+              <td>1 string × 40 blocks 12 V / 50 Ah<br /><span className="text-[13px] text-[#5b6670]">480 Vdc</span></td>
+              <td style={{ textAlign: "center" }} className="font-bold">40</td>
+              <td style={{ textAlign: "center" }} className="font-bold">31.2 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div className="ex-box">
+        <h3 className="mb-2 text-[15px] font-bold">How the figures are checked</h3>
+        <div className="ex-calc">TT010ELR: T = (9 × 60 × 240 × 1.0) / 10,000 × 65 % = 12.96 × 65 % = <span className="font-bold text-[#c8102e]">8.4 minutes</span></div>
+        <div className="ex-calc">TT020EL: T = (33 × 60 × 480 × 1.0) / 20,000 × 65 % = 47.52 × 65 % = <span className="font-bold text-[#c8102e]">30.9 minutes</span></div>
+        <div className="ex-calc">TT030EL: T = (50 × 60 × 480 × 1.0) / 30,000 × 65 % = 48 × 65 % = <span className="font-bold text-[#c8102e]">31.2 minutes</span></div>
+      </div>
+
       <div className="my-5 rounded-lg border border-[#f3d6dc] bg-[#fdf2f4] p-4 text-[14.5px]">
         <strong>When an exact figure is required.</strong> For projects with a contractually guaranteed autonomy, the estimate above should be confirmed against the battery manufacturer's constant-power discharge table.
       </div>
     </div>
   );
-}
+}
